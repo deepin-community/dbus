@@ -16,6 +16,10 @@ dbus (1.16.2-2deepin3) unstable; urgency=medium
     method returns and errors as requested replies   Upstream:
     https://gitlab.freedesktop.org/dbus/dbus/-
     /commit/6cd3ad15a6974318df6e6456d6b245af1f97fd33
+  * fix(cve): CVE-2026-128885 (medium) - sysdeps-unix: Make _dbus_poll()
+    emulate poll() more accurately   Upstream:
+    https://gitlab.freedesktop.org/dbus/dbus/-
+    /commit/dab3fee27affab37c97a8323a36385ed818f3562
 
  -- deepin-ci-robot <packages@deepin.org>  Fri, 13 Nov 2026 12:06:46 +0800
 
