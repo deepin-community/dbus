@@ -12,6 +12,10 @@ dbus (1.16.2-2deepin3) unstable; urgency=medium
     /commit/20c9f78aa53e02c8a51dd0ed9416bd4e040c6af5,https://gitlab.free
     desktop.org/dbus/dbus/-
     /commit/10a4898950d1d58bfa167addfb01dfa1f925ea02
+  * fix(cve): CVE-2026-143952 (unknown) - bus-connection: Only treat
+    method returns and errors as requested replies   Upstream:
+    https://gitlab.freedesktop.org/dbus/dbus/-
+    /commit/6cd3ad15a6974318df6e6456d6b245af1f97fd33
 
  -- deepin-ci-robot <packages@deepin.org>  Fri, 13 Nov 2026 12:06:46 +0800
 
