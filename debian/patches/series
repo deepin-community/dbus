@@ -5,3 +5,4 @@ debian/sysusers.d-Set-user-s-home-directory-to-nonexistent.patch
 CVE-2026-120749.patch
 CVE-2026-143952.patch
 CVE-2026-128885.patch
+CVE-2026-143951.patch
