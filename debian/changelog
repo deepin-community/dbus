@@ -15,17 +15,17 @@ dbus (1.16.2-2deepin5) unstable; urgency=medium
   * fix(cve): CVE-2026-143952 (unknown) - bus-connection: Only treat
     method returns and errors as requested replies   Upstream:
     https://gitlab.freedesktop.org/dbus/dbus/-
-    /commit/6cd3ad15a6974318df6e6456d6b245af1f97fd33
+    /commit/331584edc4cb808f1eb0322c0e1b212ff29aa66b,https://gitlab.freedesktop.org/dbus/dbus/-/commit/6cd3ad15a6974318df6e6456d6b245af1f97fd33,https://gitlab.freedesktop.org/dbus/dbus/-/commit/3ab7290350900abd9375e8dbab3ae3ed2f153b17,https://gitlab.freedesktop.org/dbus/dbus/-/commit/fe0561967b820c9e977cb91ef19d9a3bb37e990a
   * fix(cve): CVE-2026-128885 (medium) - sysdeps-unix: Make _dbus_poll()
     emulate poll() more accurately   Upstream:
     https://gitlab.freedesktop.org/dbus/dbus/-
-    /commit/dab3fee27affab37c97a8323a36385ed818f3562
+    /commit/dab3fee27affab37c97a8323a36385ed818f3562,https://gitlab.freedesktop.org/dbus/dbus/-/commit/39f831b9b01e8efee936a76daeaf5ee83717e98a,https://gitlab.freedesktop.org/dbus/dbus/-/commit/13f17efe57ef11d7648965d0955a6433d82615de,https://gitlab.freedesktop.org/dbus/dbus/-/commit/8729477ee1d0b19c09548d97aa2831dc7b4a4491
   * fix(cve): CVE-2026-143951 (unknown) - connection: Only method
     returns and errors can match a pending call   Upstream:
     https://gitlab.freedesktop.org/dbus/dbus/-
-    /commit/af82fe270414745c4e288ed53d76290ef563b390
+    /commit/af82fe270414745c4e288ed53d76290ef563b390,https://gitlab.freedesktop.org/dbus/dbus/-/commit/3ab7290350900abd9375e8dbab3ae3ed2f153b17,https://gitlab.freedesktop.org/dbus/dbus/-/commit/fe0561967b820c9e977cb91ef19d9a3bb37e990a
 
- -- deepin-ci-robot <packages@deepin.org>  Fri, 13 Nov 2026 12:06:46 +0800
+ -- deepin-ci-robot <packages@deepin.org>  Thu, 17 Dec 2026 22:00:00 +0800
 
 dbus (1.16.2-2deepin4) unstable; urgency=medium
 
